@@ -1,0 +1,240 @@
+:root {
+  /* COLORS — semantic */
+  --color-primary: #1D00F5;
+  --color-secondary: #E34305;
+  --color-ink: #000000;
+  --color-surface: #FFFFFF;
+  --color-dawn: #E6F1FF;
+  --color-sunrise: #FFF7EF;
+  --color-cream: #FFF9EC;
+  --color-warm-neutral: #5F534A;
+  --color-accent-bright: #0033FF;
+  --color-primary-hover: #002FA7;
+  --color-input-bg: #f5f7fb;
+
+  /* COLORS — scale */
+  --colors-orange-alpha-10: rgba(235, 76, 24, 0.1);
+  --colors-main-alpha-10: rgba(0, 0, 0, 0.1);
+  --colors-blue-alpha-16: rgba(0, 72, 255, 0.16);
+  --colors-blue-alpha-50: rgba(0, 72, 255, 0.5);
+  --colors-orange-alpha-50: rgba(235, 76, 24, 0.5);
+  --colors-main-alpha-50: rgba(0, 0, 0, 0.5);
+  --colors-blue-100: #E6F1FF;
+  --colors-blue-200: #C5DDF8;
+  --colors-blue-300: #75A7E3;
+  --colors-blue-400: #428AE3;
+  --colors-blue-500: #0033FF;
+  --colors-blue-600: #1D00F5;
+  --colors-blue-700: #002FA7;
+  --colors-blue-800: #05054E;
+  --colors-orange-100: #FFF7EF;
+  --colors-orange-200: #FFF3E1;
+  --colors-orange-300: #FFE7C6;
+  --colors-orange-400: #EFC5A7;
+  --colors-orange-500: #F8A164;
+  --colors-orange-600: #E34305;
+  --colors-orange-700: #741E02;
+  --colors-orange-800: #2A0B01;
+  --colors-main-black: #000000;
+  --colors-main-blue: var(--color-primary);
+  --colors-main-orange: var(--color-secondary);
+  --colors-main-white: #FFFFFF;
+  --second-light: var(--color-cream);
+  --second-dark: var(--color-warm-neutral);
+
+  /* SPACING */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 32px;
+  --space-lg: 48px;
+  --space-xl: 96px;
+
+  /* RADIUS */
+  --radius-sm: 16px;
+  --radius-md: 24px;
+  --radius-lg: 40px;
+  --radius-full: 9999px;
+
+  /* TYPOGRAPHY — General */
+  --font-general-heading-1: normal 400 3rem/1.04 'Reckless Neue', serif;
+  --font-general-heading-2: normal 400 1.875rem/1.2 Flama, sans-serif;
+  --font-general-heading-3: normal 400 1.875rem/1.2 Flama, sans-serif;
+  --font-general-heading-4: normal 400 1.5rem/1.3 Flama, sans-serif;
+  --font-general-heading-5: normal 500 1.375rem/1.3 Flama, sans-serif;
+  --font-general-heading-6: normal 350 1.375rem/1.3 Flama, sans-serif;
+  --font-general-title: italic 350 7.5rem/0.85 'Reckless Neue', serif;
+  --font-general-body-large: normal 350 1.875rem/1.3 Flama, sans-serif;
+  --font-general-body: normal 300 1.5rem/1.3 Flama, sans-serif;
+  --font-general-body-small: normal 300 1.375rem/1.3 Flama, sans-serif;
+  --font-general-page-tag: italic 350 1.25rem/1 'Reckless Neue', serif;
+  --font-general-button: normal 500 1.375rem/1.2 'Reckless Neue', serif;
+  --font-general-button-web: normal 400 1.375rem/1.2 Flama, sans-serif;
+  --font-general-link: normal 400 1.375rem/1.1 'Reckless Neue', serif;
+  --font-general-details: normal 300 1rem/1.3 Flama, sans-serif;
+  --font-general-list: normal 350 1.875rem/2.4 Flama, sans-serif;
+  --font-general-label: normal 350 1.875rem/1.3 Flama, sans-serif;
+
+  /* TYPOGRAPHY — Presentation */
+  --font-presentation-title: normal 400 5.75rem/0.85 'Source Serif Pro', serif;
+  --font-presentation-heading-1: italic 400 4.0625rem/1.1 'Source Serif Pro', serif;
+  --font-presentation-heading-2: normal 500 2rem/1.1 Barlow, sans-serif;
+  --font-presentation-body-large: normal 400 2.25rem/1.15 'Barlow Semi Condensed', sans-serif;
+  --font-presentation-body-regular: normal 400 1.875rem/1.15 'Barlow Semi Condensed', sans-serif;
+  --font-presentation-body-small: normal 400 1.375rem/1.5 'Barlow Semi Condensed', sans-serif;
+  --font-presentation-list: normal 400 2.25rem/1.6 Barlow, sans-serif;
+  --font-presentation-quote: normal 400 4.0625rem/1.1 'Source Serif Pro', serif;
+  --font-presentation-label: normal 400 1.75rem/1.3 Barlow, sans-serif;
+  --font-presentation-pagination: normal 400 1.375rem/1 'Barlow Semi Condensed', sans-serif;
+  --font-presentation-details: normal 500 0.9375rem/1.1 Barlow, sans-serif;
+  --font-presentation-small-details: normal 300 1.125rem/1.3 'Barlow Condensed', sans-serif;
+  --font-presentation-link: normal 400 1.25rem/1.1 'Source Serif Pro', serif;
+  --font-presentation-body-dense: normal 400 1.375rem/1.5 Flama, 'Barlow Semi Condensed', sans-serif;
+  --font-presentation-table: normal 400 1.0625rem/1.4 'Barlow Semi Condensed', Flama, sans-serif;
+  --font-presentation-label-small: normal 400 0.875rem/1.2 'Flama Condensed', 'Barlow Condensed', sans-serif;
+
+  /* CHARTS — Presentation */
+  --chart-performed: var(--colors-main-blue);
+  --chart-scheduled: var(--colors-blue-300);
+  --chart-cumulative: var(--colors-main-black);
+  --chart-ceiling: var(--colors-main-orange);
+  --chart-axis: rgba(0, 0, 0, 0.06);
+  --chart-grid: rgba(0, 0, 0, 0.25);
+  --chart-positive: var(--colors-main-blue);
+  --chart-negative: var(--colors-main-orange);
+  --rag-red: #c5352a;
+  --rag-amber: #e8a72b;
+  --rag-green: #2c8d4a;
+
+  /* TYPOGRAPHY — Socials */
+  --font-socials-heading-1: italic 400 4rem/1.2 'Reckless Neue', serif;
+  --font-socials-heading-2: normal 400 3rem/1.3 Flama, sans-serif;
+  --font-socials-heading-3: normal 400 2.5rem/1.2 Flama, sans-serif;
+  --font-socials-number-title: italic 350 18.75rem/0.85 'Reckless Neue', serif;
+  --font-socials-tag-text: normal 400 2rem/1 'Flama Condensed', sans-serif;
+  --font-socials-body-large: normal 350 2.875rem/1.3 Flama, sans-serif;
+  --font-socials-body: normal 300 2.8125rem/1.3 Flama, sans-serif;
+  --font-socials-body-small: normal 300 2.375rem/1.3 Flama, sans-serif;
+  --font-socials-percentage: italic 350 8.125rem/0.85 'Reckless Neue', serif;
+}
+
+/* ---- layout aliases + grain (references/for-html.md) ---- */
+:root {
+  --color-bg: var(--color-surface);
+  --color-text: var(--color-ink);
+  --color-accent: var(--color-primary);
+  --color-accent-hover: var(--color-primary-hover);
+  --color-border: var(--colors-main-alpha-10);
+  --grad-atmospheric: linear-gradient(160deg, var(--colors-blue-100) 0%, var(--colors-main-white) 70%);
+  --grad-dawn: linear-gradient(160deg, var(--colors-main-blue) 0%, var(--colors-blue-400) 45%, var(--colors-blue-100) 100%);
+  --gap-sm: clamp(0.5rem, 0.75vw, 0.75rem);
+  --gap: clamp(1.25rem, 3vw, 3rem);
+  --gap-block: clamp(1rem, 2vw, 2rem);
+  --card-pad: clamp(1.5rem, 3vw, var(--space-md));
+  --section-v: clamp(3rem, 6vw, 6rem);
+  --section-h: clamp(1.25rem, 3vw, 3rem);
+  --container-max: 100rem;
+  --radius-card: clamp(1.5rem, 3vw, var(--radius-lg));
+  --focus-ring: 2px solid var(--colors-main-blue);
+  --focus-offset: 3px;
+  --grain-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--color-bg); color: var(--color-text);
+  font-family: Flama, sans-serif; font-weight: 400;
+  font-size: clamp(1rem, 1.1vw, 1.125rem); line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+small, .meta, figcaption, label { font-size: max(0.875rem, 1em); }
+:focus:not(:focus-visible) { outline: none; }
+:focus-visible { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+.container { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--section-h); }
+.section { padding-block: var(--section-v); }
+.skip-link { position: absolute; left: -999px; top: 0.5rem; background: var(--color-ink); color: #fff; padding: 0.5rem 1rem; border-radius: var(--radius-full); z-index: 10; }
+.skip-link:focus { left: 0.5rem; }
+
+.grain, .surface-dawn, .card--gradient { position: relative; overflow: hidden; }
+.grain::after, .surface-dawn::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  border-radius: inherit; background-image: var(--grain-noise); opacity: 0.6; mix-blend-mode: screen;
+}
+.grain > *, .surface-dawn > * { position: relative; z-index: 2; }
+.atmospheric { background: var(--grad-atmospheric); }
+.surface-dawn { background: var(--grad-dawn); color: var(--colors-main-white); }
+
+/* ---- nav ---- */
+.itp-logo { display: inline-block; color: var(--color-ink); line-height: 0; }
+.itp-logo svg { height: 24px; width: auto; }
+.itp-logo--on-dark { color: var(--color-surface); }
+.site-nav { display: flex; align-items: center; justify-content: space-between; gap: var(--gap); flex-wrap: wrap; padding-block: 0.75rem; border-bottom: 1px solid var(--color-border); }
+.site-nav__links { display: flex; align-items: center; gap: 0.5rem 1.5rem; list-style: none; }
+.nav-text-link { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.2em; text-decoration-thickness: 1px; transition: color .2s, text-decoration-color .2s; font-size: 0.9375rem; color: var(--colors-main-black); }
+.nav-text-link:hover, .nav-text-link:focus-visible { text-decoration-color: currentColor; color: var(--colors-main-blue); }
+
+/* ---- headline ---- */
+.headline { display: flex; flex-direction: column; }
+.headline__upper { font: var(--font-general-heading-2); font-size: clamp(1.875rem, 3.5vw, 2.75rem); text-transform: uppercase; letter-spacing: 0.01em; line-height: 0.95; }
+.headline__italic { font: var(--font-general-title); font-size: clamp(2.5rem, 5vw, 7.5rem); line-height: 0.9; margin-top: 0.15em; align-self: flex-start; padding-left: clamp(2.5rem, 12vw, 6rem); }
+.headline--compact .headline__italic { font-size: clamp(2rem, 4vw, 3.5rem); margin-top: 0.1em; }
+h1.headline .headline__italic, .hero .headline__italic { color: var(--colors-main-blue); }
+h2 { font: var(--font-general-heading-1); font-size: clamp(2rem, 3.5vw, 3rem); }
+h3.serif-title { font: var(--font-general-heading-1); font-size: 1.75rem; line-height: 1.1; }
+.lead { font-size: clamp(1.125rem, 1.5vw, 1.375rem); max-width: 34rem; }
+.meta { color: var(--color-warm-neutral); font-size: 0.9375rem; }
+
+/* ---- buttons / pills ---- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.75rem 1.5rem; border-radius: var(--radius-full); font-family: Flama, sans-serif; font-weight: 400; font-size: 1rem; line-height: 1.2; cursor: pointer; text-decoration: none; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); transition: background .2s, color .2s; }
+.btn:hover { background: var(--colors-blue-100); }
+.btn--primary { background: var(--color-accent); color: var(--colors-main-white); border-color: transparent; }
+.btn--primary:hover { background: var(--color-accent-hover); }
+.btn--primary:focus-visible, .btn--on-dark:focus-visible { outline-color: var(--colors-main-black); }
+.pill { display: inline-flex; align-items: center; padding: 0.35rem 0.9rem; border-radius: var(--radius-full); background: var(--colors-main-black); color: var(--colors-main-white); font-weight: 500; font-size: 0.875rem; letter-spacing: 0.06em; text-transform: uppercase; align-self: flex-start; }
+.pill--blue { background: var(--colors-blue-100); color: var(--colors-blue-800); }
+.text-caps { font-family: 'Flama Condensed', Impact, sans-serif; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--colors-blue-800); }
+
+/* ---- cards / bento ---- */
+.card { position: relative; background: var(--color-surface); border-radius: var(--radius-card); padding: var(--card-pad); display: flex; flex-direction: column; gap: var(--gap-block); overflow: hidden; }
+.card p { line-height: 1.45; color: var(--colors-main-black); }
+.card--light-blue { background: var(--colors-blue-100); }
+.card--light-blue p, .card--light-blue li { color: var(--colors-blue-800); }
+.card--blue { background: var(--colors-main-blue); color: var(--colors-main-white); }
+.card--blue p, .card--blue h3 { color: var(--colors-main-white); }
+.band { background: var(--colors-blue-100); border-radius: var(--radius-card); padding: var(--gap-block); }
+.grid { display: grid; gap: var(--gap-sm); grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.grid--3 { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.grid--steps { grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); }
+.card .btn { margin-top: auto; align-self: flex-start; }
+.card__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; }
+.card__actions .btn { margin-top: 0; }
+.section-head { display: flex; flex-direction: column; gap: 1rem; margin-bottom: var(--gap); max-width: 44rem; }
+
+/* ---- hero ---- */
+.hero { padding-block: var(--section-v); }
+.hero__grid { display: grid; grid-template-columns: 1fr; gap: var(--gap-block); max-width: 62rem; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* ---- code ---- */
+pre { background: var(--colors-main-black); color: var(--colors-main-white); border-radius: var(--radius-sm); padding: 1rem 1.25rem; overflow-x: auto; font-size: 0.9375rem; line-height: 1.5; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+:not(pre) > code { background: var(--colors-blue-100); color: var(--colors-blue-800); border-radius: 6px; padding: 0.1em 0.4em; }
+.card--blue :not(pre) > code { background: rgba(255,255,255,.15); color: #fff; }
+.steps { list-style: none; counter-reset: step; }
+.steps > li { counter-increment: step; }
+.steps h3::before { content: counter(step) ". "; font-style: italic; color: var(--colors-main-blue); }
+
+/* ---- table ---- */
+.table-wrap { overflow-x: auto; background: var(--color-surface); border-radius: var(--radius-card); padding: var(--card-pad); }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding-bottom: 1rem; font-family: 'Flama Condensed', sans-serif; text-transform: uppercase; letter-spacing: .06em; color: var(--colors-blue-800); }
+th, td { text-align: left; padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+th { font-weight: 500; font-size: 0.875rem; text-transform: uppercase; letter-spacing: .06em; color: var(--colors-blue-800); }
+td:first-child { white-space: nowrap; }
+
+/* ---- footer ---- */
+.footer-dark { background: var(--colors-main-black); color: var(--colors-main-white); padding-block: var(--space-md); margin-top: var(--section-v); }
+.footer-dark .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.footer-dark .meta { color: rgba(255,255,255,.85); }
+.footer-dark a { color: #fff; }
+.pill--on-blue { background: var(--colors-main-white); color: var(--colors-main-black); }

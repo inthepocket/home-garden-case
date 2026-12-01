@@ -1,0 +1,82 @@
+/**
+ * ITP brand fonts: @font-face declarations. Lives NEXT TO the woff2 files, so URLs are bare
+ * relative paths and the same file works inside the skill and in any output.
+ * Output: copy the whole fonts/ folder (woff2 + this file) to <output>/assets/fonts/ and link
+ * <link rel="stylesheet" href="assets/fonts/fonts.css">. Token values: ../design.md.
+ *
+ * Presentation decks add a Google Fonts fallback link (see references/for-presentation.md):
+ * <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,400;0,600;1,400;1,600&family=Barlow:wght@400;500&family=Barlow+Semi+Condensed:wght@400&family=Barlow+Condensed:wght@300&display=swap" rel="stylesheet">
+ */
+
+
+@font-face {
+  font-family: 'Reckless Neue';
+  src: url('RecklessNeue-LightItalic.woff2') format('woff2');
+  font-weight: 350;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Reckless Neue';
+  src: url('RecklessNeue-RegularItalic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Reckless Neue';
+  src: url('RecklessNeue-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Reckless Neue';
+  src: url('RecklessNeue-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Flama;
+  src: url('Flama-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Flama;
+  src: url('Flama-Book.woff2') format('woff2');
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Flama;
+  src: url('Flama-Book.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Flama;
+  src: url('Flama-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Flama Condensed';
+  src: url('FlamaCondensed-Book.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
